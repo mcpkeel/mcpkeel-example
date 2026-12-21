@@ -1760,7 +1760,7 @@
       "transport": "stdio"
     },
     "time": {
-      "integrity": "sha256-lM2lXj1DyySwYZDZEM9hjhD96DdhMIUnClqPFr7aHms=",
+      "integrity": "sha256-ZJefpvQ27irEfE/3GOKWGrrvdm1Ox6yZIZgq6SNNIZQ=",
       "package": {
         "ecosystem": "pypi",
         "integrity": "sha256-FyX7BoWd211GDU6oIRU/7b2EckHxovjb3+4IOHmxzaQ=",
@@ -1794,35 +1794,30 @@
               "source_timezone": {
                 "default": "UTC",
                 "description": "Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Optional: defaults to the server's local timezone, 'UTC', when omitted.",
-                "title": "Source Timezone",
                 "type": "string"
               },
               "target_timezone": {
                 "default": "UTC",
                 "description": "Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Optional: defaults to the server's local timezone, 'UTC', when omitted.",
-                "title": "Target Timezone",
                 "type": "string"
               },
               "time": {
                 "description": "Time to convert in 24-hour format (HH:MM)",
-                "title": "Time",
                 "type": "string"
               }
             },
             "required": [
               "time"
             ],
-            "title": "convert_timeArguments",
             "type": "object"
           },
-          "integrity": "sha256-PB3sivbYoJIHSVavVoYZYvObK+CIbMeqJsDlur7ATbY=",
+          "integrity": "sha256-XGjQNfJl+qurQ6gdKxv/vYO9he2IJ+cuj52VwWj/OMc=",
           "outputSchema": {
             "$defs": {
               "LaterOccurrence": {
                 "description": "The second reading of an ambiguous source time (#5196).",
                 "properties": {
                   "note": {
-                    "title": "Note",
                     "type": "string"
                   },
                   "source": {
@@ -1832,7 +1827,6 @@
                     "$ref": "#/$defs/TimeResult"
                   },
                   "time_difference": {
-                    "title": "Time Difference",
                     "type": "string"
                   }
                 },
@@ -1848,19 +1842,15 @@
               "TimeResult": {
                 "properties": {
                   "datetime": {
-                    "title": "Datetime",
                     "type": "string"
                   },
                   "day_of_week": {
-                    "title": "Day Of Week",
                     "type": "string"
                   },
                   "is_dst": {
-                    "title": "Is Dst",
                     "type": "boolean"
                   },
                   "timezone": {
-                    "title": "Timezone",
                     "type": "string"
                   }
                 },
@@ -1894,7 +1884,6 @@
                 "$ref": "#/$defs/TimeResult"
               },
               "time_difference": {
-                "title": "Time Difference",
                 "type": "string"
               }
             },
@@ -1920,30 +1909,24 @@
               "timezone": {
                 "default": "UTC",
                 "description": "IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Optional: defaults to the server's local timezone, 'UTC', when omitted.",
-                "title": "Timezone",
                 "type": "string"
               }
             },
-            "title": "get_current_timeArguments",
             "type": "object"
           },
-          "integrity": "sha256-eguj5td+hpIc9i9fBPPhB6/gas1mokyxiM4uEOKbBW0=",
+          "integrity": "sha256-YwWIpzTi9XHJHaYmqKd285pBbW0au0urEvVqv+vC7m8=",
           "outputSchema": {
             "properties": {
               "datetime": {
-                "title": "Datetime",
                 "type": "string"
               },
               "day_of_week": {
-                "title": "Day Of Week",
                 "type": "string"
               },
               "is_dst": {
-                "title": "Is Dst",
                 "type": "boolean"
               },
               "timezone": {
-                "title": "Timezone",
                 "type": "string"
               }
             },
@@ -1971,57 +1954,47 @@
                 "default": 0,
                 "description": "Whole days before now",
                 "minimum": 0,
-                "title": "Days Ago",
                 "type": "integer"
               },
               "hours_ago": {
                 "default": 0,
                 "description": "Whole hours before now",
                 "minimum": 0,
-                "title": "Hours Ago",
                 "type": "integer"
               },
               "minutes_ago": {
                 "default": 0,
                 "description": "Whole minutes before now",
                 "minimum": 0,
-                "title": "Minutes Ago",
                 "type": "integer"
               },
               "seconds_ago": {
                 "default": 0,
                 "description": "Whole seconds before now",
                 "minimum": 0,
-                "title": "Seconds Ago",
                 "type": "integer"
               },
               "timezone": {
                 "default": "UTC",
                 "description": "IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Optional: defaults to the server's local timezone, 'UTC', when omitted.",
-                "title": "Timezone",
                 "type": "string"
               }
             },
-            "title": "get_time_agoArguments",
             "type": "object"
           },
-          "integrity": "sha256-Gf2BLVjVKrU7wjDlV87Zk8JGT4G6zKMXBPoCUTE41dg=",
+          "integrity": "sha256-PxSSQET16SBoh0YLagp0OIdY1Sd5giTnFRQ36rytuGs=",
           "outputSchema": {
             "properties": {
               "datetime": {
-                "title": "Datetime",
                 "type": "string"
               },
               "day_of_week": {
-                "title": "Day Of Week",
                 "type": "string"
               },
               "is_dst": {
-                "title": "Is Dst",
                 "type": "boolean"
               },
               "timezone": {
-                "title": "Timezone",
                 "type": "string"
               }
             },
